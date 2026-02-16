@@ -1,0 +1,16 @@
+
+## Step-by-Step: Build, Run, and Push to GitHub
+
+### 1. Install Docker Desktop
+1. Download `Docker Desktop Installer.exe`
+2. Double-click and run it
+3. Keep "Use WSL 2" checked (recommended) [citation:10]
+4. Restart when prompted
+5. Launch Docker Desktop (you'll see the whale icon)
+6. Accept the license agreement
+7. Sign in or create a free Docker account
+
+### 2. Verify Installation
+Open PowerShell or Command Prompt and run:
+```bash
+docker --version
