@@ -11,4 +11,4 @@ def Greater():
             break   # exit the loop if input was successful
         except ValueError:
             print("Wrong input! Please enter numbers like: 5, 10")
-            print("Try again...\n")
+            print("Try again with a good input...\n")
